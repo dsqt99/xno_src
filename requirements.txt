@@ -1,0 +1,3 @@
+arbitragelab
+PyPDF2
+pdfplumber
